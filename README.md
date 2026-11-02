@@ -14,17 +14,17 @@
 
 ## Capturas
 
-| UNUmbral (Parrilla Semanal 12h) | UNUmbral (Calculadora de Notas 0-20) |
+| UNUmbral (Horario Semanal) | UNUmbral (Control de Notas) |
 |---|---|
-| ![Parrilla semanal de cursos y horario en formato 12 horas AM/PM](assets/unumbral-horario.png) | ![Calculadora de notas vigesimales y desglose de cursos en UNUmbral](assets/unumbral-cursos.png) |
+| ![Horario semanal de clases en UNUmbral](assets/unumbral-horario.png) | ![Control de notas y cursos en UNUmbral](assets/unumbral-cursos.png) |
 
 | Reportes UNU (Campus Universitario) | CV Generador (Editor A4 en Vivo) |
 |---|---|
 | ![Feed de reportes e incidencias del campus en Reportes UNU](assets/unu-inicio-estudiante.png) | ![Editor de datos del CV Generador con el currículum A4 en vivo](assets/cvgen-editor.png) |
 
-| RotaStock Plus (Inventario FIFO v2.0.2) | UNUmbral (Vista Móvil PWA) |
+| RotaStock Plus (Control de Almacén) | UNUmbral (Vista en Celular) |
 |---|---|
-| ![Panel de control de RotaStock Plus con KPIs y gráficos](assets/rota-panel.png) | ![Vista móvil responsiva de UNUmbral en formato 12 horas](assets/unumbral-movil.png) |
+| ![Panel de control de RotaStock Plus con KPIs y gráficos](assets/rota-panel.png) | ![Vista de UNUmbral en dispositivo móvil](assets/unumbral-movil.png) |
 
 Reclutadores de talento técnico, líderes de ingeniería y colaboradores exploran los seis sistemas publicados con código abierto o demostraciones interactivas, descargan el currículum profesional actualizado en formato PDF o Word, y consultan las credenciales y certificaciones técnicas en bases de datos relacionales.
 
@@ -77,7 +77,7 @@ El portafolio exhibe seis aplicaciones desarrolladas y mantenidas de forma indep
 | Proyecto | Tipo / Dominio | Stack Principal | Demo / Repositorio |
 |---|---|---|---|
 | **Reportes UNU** | Gestión de campus universitario | Angular 19, TypeScript, Node.js, MySQL | [Demo](https://reportes-unu.vercel.app/) · [Código](https://github.com/TeVerde29/Reportes_UNU) |
-| **UNUmbral** | Organizador académico PWA / Android | JavaScript ES6+, Dexie.js (IndexedDB), Capacitor, Pako Zlib | [Demo PWA](https://teverde29.github.io/UNUmbral/) · [Código](https://github.com/TeVerde29/unumbral) |
+| **UNUmbral** | Horarios, notas y tareas sin conexión | JavaScript ES6+, Dexie.js (IndexedDB), Capacitor, Pako Zlib | [Demo PWA](https://teverde29.github.io/UNUmbral/) · [Código](https://github.com/TeVerde29/unumbral) |
 | **CV Generador** | Editor de currículums 100% en navegador | Angular 19, TypeScript, SCSS, docx, jsPDF | [Demo](https://cv-generador-ricra.vercel.app/) · [Código](https://github.com/TeVerde29/CV-Generador) |
 | **RotaStock Plus** | Control de inventario FIFO offline | Electron 30, JavaScript Vanilla, SQLite WAL, JSON | [Instalador v2.0.2](https://github.com/TeVerde29/RotaStock-Plus/releases/tag/v2.0.2) · [Código](https://github.com/TeVerde29/RotaStock-Plus) |
 | **El Frejolito** | Vitrina web gastronómica | HTML5, CSS3, Tailwind Play CDN, GSAP 3.12, Lenis | [Demo](https://teverde29.github.io/pagina-web-el-frejolito/) · [Código](https://github.com/TeVerde29/pagina-web-el-frejolito) |
@@ -124,7 +124,7 @@ Portafolio/
 │   └── Certificado - TodoCode MySQL.html# Credencial web completa del certificado de TodoCode
 └── assets/                              # Recursos gráficos locales y capturas de proyectos
     ├── foto.png                         # Retrato del hero
-    ├── unumbral-*.png                   # 6 capturas oficiales de la PWA UNUmbral
+    ├── unumbral-*.png                   # 7 capturas de la aplicación UNUmbral
     ├── unu-*.png                        # 8 capturas del sistema Reportes UNU
     ├── cvgen-*.png                      # 7 capturas del editor de CV Generador
     ├── rota-*.png                       # 8 capturas del software de inventario RotaStock Plus

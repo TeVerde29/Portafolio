@@ -235,12 +235,13 @@
       ["assets/unu-datos-movil.png", "Perfil y datos del usuario en vista móvil"]
     ],
     unumbral: [
-      ["assets/unumbral-hoy.png", "Vista Hoy: panel de control diario con próxima clase, horario del día y tareas"],
-      ["assets/unumbral-horario.png", "Parrilla semanal de horario en formato de 12 horas (AM/PM) con chips por asignatura"],
-      ["assets/unumbral-cursos.png", "Catálogo de asignaturas con cálculo vigesimal (0 a 20) y desglose de créditos"],
-      ["assets/unumbral-tareas.png", "Planificador de tareas y entregas clasificadas por urgencia e importancia"],
-      ["assets/unumbral-qr.png", "Transferencia de horario P2P mediante código QR comprimido con Deflate Zlib"],
-      ["assets/unumbral-movil.png", "Interfaz responsiva de UNUmbral en dispositivo móvil"]
+      ["assets/unumbral-hoy.png", "Vista Hoy: resumen del día con la próxima clase y tareas pendientes"],
+      ["assets/unumbral-horario.png", "Horario semanal organizado por días y horas de clase"],
+      ["assets/unumbral-cursos.png", "Lista de cursos, notas acumuladas y simulador para aprobar"],
+      ["assets/unumbral-tareas.png", "Organizador de tareas ordenadas por fecha y urgencia"],
+      ["assets/unumbral-qr.png", "Compartir el horario mediante código QR de celular a celular"],
+      ["assets/unumbral-panel.png", "Ajustes y configuración del ciclo universitario"],
+      ["assets/unumbral-movil.png", "Diseño cómodo para el celular en modo oscuro"]
     ],
     cvgen: [
       ["assets/cvgen-portada.png", "Portada de CV Generador con cifras y llamada a la acción"],
