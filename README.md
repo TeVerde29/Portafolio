@@ -72,7 +72,7 @@ El proyecto prioriza la ligereza y la portabilidad:
 
 ## Sistemas presentados
 
-El portafolio exhibe seis aplicaciones desarrolladas y mantenidas de forma independiente:
+El portafolio exhibe ocho aplicaciones desarrolladas y mantenidas de forma independiente:
 
 | Proyecto | Tipo / Dominio | Stack Principal | Demo / Repositorio |
 |---|---|---|---|
@@ -82,6 +82,8 @@ El portafolio exhibe seis aplicaciones desarrolladas y mantenidas de forma indep
 | **RotaStock Plus** | Control de inventario FIFO offline | Electron 30, JavaScript Vanilla, SQLite WAL, JSON | [Instalador v2.0.2](https://github.com/TeVerde29/RotaStock-Plus/releases/tag/v2.0.2) · [Código](https://github.com/TeVerde29/RotaStock-Plus) |
 | **El Frejolito** | Vitrina web gastronómica | HTML5, CSS3, Tailwind Play CDN, GSAP 3.12, Lenis | [Demo](https://teverde29.github.io/pagina-web-el-frejolito/) · [Código](https://github.com/TeVerde29/pagina-web-el-frejolito) |
 | **Asignador Heurístico** | Optimización geoespacial | JavaScript Vanilla, Leaflet Maps, Ruteo OSRM, VAM/MODI | [Demo](https://teverde29.github.io/Asignador-Heuristico-de-Redes-Logisticas/) · [Código](https://github.com/TeVerde29/Asignador-Heuristico-de-Redes-Logisticas) |
+| **JANKEN — The Card Duel** | Juego 1v1 P2P en navegador | JavaScript ES6+, WebRTC (PeerJS), HTML5, CSS3 | [Demo](https://teverde29.github.io/janken-poker/) · [Código](https://github.com/TeVerde29/janken-poker) |
+| **DetectIA** | Reconocimiento de dígitos manuscritos | Flask, ONNX Runtime, CNN / SVM, Kotlin (Android) | [Código](https://github.com/TeVerde29/DetectIA) |
 
 ---
 
@@ -129,7 +131,9 @@ Portafolio/
     ├── cvgen-*.png                      # 7 capturas del editor de CV Generador
     ├── rota-*.png                       # 8 capturas del software de inventario RotaStock Plus
     ├── frejolito-*.png                  # 4 capturas de la landing de El Frejolito
-    └── logistica-*.png                  # 2 capturas del Asignador Heurístico de Redes
+    ├── logistica-*.png                  # 2 capturas del Asignador Heurístico de Redes
+    ├── janken-*.png                     # 4 capturas de JANKEN — The Card Duel
+    └── detectia-*.png                   # 4 capturas de DetectIA
 ```
 
 ### Decisiones técnicas de diseño:

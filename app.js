@@ -271,6 +271,18 @@
     logistica: [
       ["assets/logistica-claro.png", "Optimización sobre mapa de Pucallpa en tema claro con métricas OSRM"],
       ["assets/logistica-oscuro.png", "Rutas y utilización por almacén en tema oscuro"]
+    ],
+    janken: [
+      ["assets/janken-mesa.png", "Mesa de duelo táctil de JANKEN — The Card Duel"],
+      ["assets/janken-arena.png", "Antesala de enfrentamiento y conexión de sala P2P"],
+      ["assets/janken-mazo.png", "Mazo de cartas 3D con tercios exactos de piedra, papel y tijera"],
+      ["assets/janken-emblema.png", "Emblema oficial de JANKEN — The Card Duel"]
+    ],
+    detectia: [
+      ["assets/detectia-web.png", "Laboratorio web comparativo en Flask: SVM Lineal vs. CNN ONNX"],
+      ["assets/detectia-app-claro.png", "Aplicación nativa Android 100% offline en modo claro"],
+      ["assets/detectia-app-oscuro.png", "Aplicación nativa Android 100% offline en modo oscuro"],
+      ["assets/detectia-matriz.png", "Matriz de confusión y evaluación de precisión sobre MNIST"]
     ]
   };
   var gal = document.getElementById("galeria");
